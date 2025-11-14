@@ -19,8 +19,8 @@
     "codecovUpload": "codecov"
   },
   "devDependencies": {
-    "@commitlint/cli": "^9.1.1",
-    "@commitlint/config-conventional": "^9.1.1",
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
     "codecov": "^3.7.1",
     "cross-env": "^7.0.0",
     "husky": "^4.2.5",
